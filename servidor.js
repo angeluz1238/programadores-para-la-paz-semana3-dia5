@@ -8,14 +8,14 @@ const servidor = http.createServer((request, response) => {
 
   if (request.method === "GET" && request.url === "/") {
     response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-    response.write("Bienvenida comunidad. Este es el servidor de participación.")
+    response.write("Bienvenidos , esta es la prueba del servidor de participacion, espero les guste.")
     response.end()
     return
   }
 
   if (request.method === "GET" && request.url === "/propuestas") {
     response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" })
-    response.write("Lista inicial de propuestas: convivencia, información clara y participación.")
+    response.write("Lista inicial de propuestas: respeto, comunicación clara y trabajo en equipo.")
     response.end()
     return
   }

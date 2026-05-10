@@ -1,8 +1,8 @@
 Reflexión sobre plataformas participativas – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:09/mayo/2026
+Nombre de la rama:Angeluz_Millan
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 
 Respuesta:
+
+Una plataforma participativa debe permitir consultar información y también enviar propuestas porque así las personas pueden informarse y participar activamente en su comunidad.
+El acceso a la información ayuda a que todos conozcan lo que sucede y puedan tomar mejores decisiones.
+Además, la recepción de propuestas permite que las ideas y opiniones de la comunidad sean escuchadas. 
+Esto fortalece la participación ciudadana y mejora la confianza comunitaria. 
+También es importante que exista claridad en las respuestas para evitar confusiones y mantener una buena comunicación.
+La transparencia y la responsabilidad digital ayudan a que las personas utilicen la plataforma de manera respetuosa y segura.

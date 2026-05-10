@@ -1,47 +1,51 @@
 Conceptos básicos de servidor y HTTP – Semana 3 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Angeluz Millan Alvarez
+Fecha:09/mayo/2026
+Nombre de la rama:Angeluz_Millan
 
 Responde con tus propias palabras.
 
 1. ¿Qué es un cliente en la web?
 
-Respuesta:
+Respuesta: Es el programa o aplicación que se conecta a un servidor para solicitar información o servicios.
+ Puede ser un navegador, una aplicación o cualquier programa que haga solicitudes a un servidor que se encuentra en otro lugar.
 
 2. ¿Qué es un servidor?
-
-Respuesta:
+Respuesta:Es una computadora o sistema que permanece funcionando todo el tiempo para recibir solicitudes de los clientes. 
+Su función es guardar información y enviarla cuando un usuario la solicita a través de internet.
 
 3. ¿Qué es HTTP explicado de forma sencilla?
 
-Respuesta:
+Respuesta: es un protocolo de trasnferencia de hipertexto, se encarga de enviar textos de informacion ,estos se procesen en la nube 
+y generan una respuesta.
 
 4. ¿Qué es una request o solicitud?
 
-Respuesta:
+Respuesta:Es la petición que hace un usuario o navegador a un servidor para solicitar información o realizar una acción.
 
 5. ¿Qué es una response o respuesta?
 
-Respuesta:
+Respuesta:Es la información o respuesta que el servidor envía al usuario después de recibir una solicitud.
 
 6. ¿Para qué sirve el método GET?
 
-Respuesta:
+Respuesta: Sirve para solicitar u obtener información desde un servidor.
 
 7. ¿Para qué sirve el método POST?
 
-Respuesta:
+Respuesta: Sirve para enviar información o datos al servidor.
 
 8. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta:abrir el servidor http://localhost:3000 en el navegador
 
 9. ¿Qué mensaje viste al abrir http://localhost:3000?
 
-Respuesta:
+Respuesta:Bienvenida comunidad. Este es el servidor de participación.
 
 10. ¿Cómo se relaciona un servidor con una plataforma participativa?
 
-Respuesta:
+Respuesta:El servidor funciona como la parte principal de la plataforma. Se encarga de recibir la información de los usuarios,
+ organizarla, guardarla de forma segura y mostrarla a otras personas para que puedan verla y participar,
+ manteniendo la información disponible todo el tiempo.
